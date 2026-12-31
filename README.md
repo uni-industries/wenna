@@ -1,3 +1,5 @@
+> **Wenna has moved to [HelloKinelo/wenna](https://github.com/HelloKinelo/wenna).** This repository is archived and no longer updated.
+
 # Wenna
 
 Let your personal agents talk to each other. Using more than one? Stop
